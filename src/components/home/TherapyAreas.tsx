@@ -14,8 +14,8 @@ export default function TherapyAreas() {
         <SectionHeading
           align="center"
           eyebrow="Therapy areas"
-          title="Focused care across five therapy areas"
-          intro="A compact, well-chosen portfolio that covers the conditions doctors treat every day."
+          title="Five therapy areas, chosen with purpose"
+          intro="A focused range for the conditions seen most often in everyday practice, from pain and acidity to infections."
         />
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
           {therapyAreas.map((a, i) => {

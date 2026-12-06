@@ -18,7 +18,7 @@ npm run build      # production build, all routes prerendered
 | Route | What it shows |
 | --- | --- |
 | `/` | Hero carousel, stats, about, therapy areas, product tabs, visual aid carousel, quality, product card download, contact CTA |
-| `/about` | Who we are, mission and vision, values, portfolio at a glance |
+| `/about` | Our story (25-year timeline), principles, how we work, mission and vision, portfolio at a glance |
 | `/products` | Full catalogue with search, therapy area and dosage form filters |
 | `/products/[slug]` | One page per product (16), with composition, indications, visual aid and related products |
 | `/quality` | WHO-GMP explainer, dosage forms |
@@ -67,4 +67,5 @@ Brand colours are defined as Tailwind tokens in `src/app/globals.css` (`brand-re
 ## Before go-live
 
 - [ ] Review the mission and vision text in `src/content/site.ts`.
+- [ ] Confirm `experienceYears` and the `story` chapters in `src/content/site.ts`.
 - [ ] Decide whether the visual aid slides, which contain clinical claims, should be public or for HCPs only.

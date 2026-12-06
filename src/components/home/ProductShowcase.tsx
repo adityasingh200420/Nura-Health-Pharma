@@ -32,8 +32,8 @@ export default function ProductShowcase() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
             eyebrow="Our products"
-            title="A portfolio built for everyday practice"
-            intro="Browse by therapy area. Each product lists its composition, pack and key indications."
+            title="Brands built for everyday practice"
+            intro="Browse by therapy area. Every product shows its composition, pack size and key indications."
           />
           <Button href="/products" variant="outline" className="shrink-0">
             View all {products.length} products <ArrowRight aria-hidden className="size-4" />

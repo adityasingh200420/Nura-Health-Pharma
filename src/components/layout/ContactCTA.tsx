@@ -12,9 +12,9 @@ export default function ContactCTA() {
           <div aria-hidden className="absolute -bottom-28 left-1/3 -z-10 size-72 rounded-full bg-brand-gold/25 blur-3xl" />
           <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div data-reveal className="max-w-2xl">
-              <h2 className="text-3xl font-bold text-white sm:text-4xl">Let&rsquo;s work together for better health</h2>
+              <h2 className="text-3xl font-bold text-white sm:text-4xl">Questions about a product or its availability?</h2>
               <p className="mt-3 text-white/85 sm:text-lg">
-                For product information, orders or availability in your area, our team in {site.city} is a call away.
+                Doctors, chemists and distributors can reach our team in {site.city} directly by phone, WhatsApp or email.
               </p>
             </div>
             <div data-reveal className="flex flex-wrap gap-3">

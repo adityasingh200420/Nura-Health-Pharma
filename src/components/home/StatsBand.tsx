@@ -1,11 +1,12 @@
-import { Boxes, FlaskConical, Layers, ShieldCheck } from "lucide-react";
+import { Award, Boxes, Layers, ShieldCheck } from "lucide-react";
 import { catalogueStats } from "@/content/products";
+import { experienceYears } from "@/content/site";
 import Container from "@/components/ui/Container";
 
 const stats = [
-  { value: String(catalogueStats.products), label: "Products in our portfolio", icon: Boxes },
+  { value: `${experienceYears}`, label: "Years of experience in pharma", icon: Award },
+  { value: String(catalogueStats.products), label: "Brands in our portfolio", icon: Boxes },
   { value: String(catalogueStats.areas), label: "Therapy areas covered", icon: Layers },
-  { value: String(catalogueStats.forms), label: "Dosage forms, adults to infants", icon: FlaskConical },
   { value: "WHO-GMP", label: "Certified manufacturing partners", icon: ShieldCheck },
 ];
 

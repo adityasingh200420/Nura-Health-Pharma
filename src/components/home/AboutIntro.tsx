@@ -1,16 +1,16 @@
 import Image from "next/image";
-import { ArrowRight, CircleCheckBig, Quote } from "lucide-react";
+import { ArrowRight, CircleCheckBig } from "lucide-react";
 import logo from "@/assets/brand/logo.png";
-import { site } from "@/content/site";
+import { experienceYears, site } from "@/content/site";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 const points = [
-  "Proven molecules and rational combinations",
+  "Well-established molecules and combinations",
   "Tablets, capsules, injections, suspensions and drops",
-  "Medicines for adults, children and infants",
-  `Based in ${site.city} (${site.stateShort}), serving doctors and pharmacies`,
+  "Options for adults, children and infants",
+  `Direct support from our team in ${site.city}`,
 ];
 
 export default function AboutIntro() {
@@ -23,17 +23,23 @@ export default function AboutIntro() {
             <div aria-hidden className="absolute -bottom-24 -left-16 size-64 rounded-full bg-brand-red/10 blur-3xl" />
             <Image src={logo} alt="NuraHealth logo" sizes="(min-width: 1024px) 380px, 70vw" className="relative mx-auto w-[72%] max-w-[340px]" />
           </div>
-          <div className="absolute right-4 -bottom-8 max-w-[290px] rounded-2xl bg-brand-navy p-5 text-white shadow-lift sm:-right-6">
-            <Quote aria-hidden className="size-6 text-brand-gold" />
-            <p className="mt-2 font-display text-[0.95rem] leading-snug font-semibold italic">{site.tagline}</p>
+          <div className="absolute right-4 -bottom-8 flex items-center gap-4 rounded-2xl bg-brand-navy px-6 py-5 text-white shadow-lift sm:-right-6">
+            <p className="bg-gradient-to-b from-brand-gold to-brand-orange bg-clip-text font-display text-5xl leading-none font-extrabold text-transparent">
+              {experienceYears}
+            </p>
+            <p className="font-display text-sm leading-snug font-semibold">
+              years of experience
+              <br />
+              <span className="font-normal text-white/70">in the pharmaceutical trade</span>
+            </p>
           </div>
         </div>
 
         <div>
           <SectionHeading
-            eyebrow="About NuraHealth"
-            title="Quality medicines that make everyday care dependable"
-            intro={`${site.name} brings trusted formulations to doctors, pharmacies and patients. Our portfolio spans pain management, gastro care, allergy, nutritional support and antibiotics, with every product manufactured by WHO-GMP certified companies.`}
+            eyebrow="Our story"
+            title={`${experienceYears} years of experience, now in every NuraHealth pack`}
+            intro={`${site.name} is built on ${experienceYears} years of experience in the pharmaceutical trade. We have put everything we learned into a focused range of 16 medicines for pain, gastro care, allergy, nutritional support and infections, and every one is manufactured by a WHO-GMP certified company.`}
           />
           <ul data-reveal className="mt-8 grid gap-3 sm:grid-cols-2">
             {points.map((p) => (
@@ -45,7 +51,7 @@ export default function AboutIntro() {
           </ul>
           <div data-reveal className="mt-8">
             <Button href="/about" variant="primary">
-              Know more about us <ArrowRight aria-hidden className="size-4 transition-transform group-hover:translate-x-0.5" />
+              Read our story <ArrowRight aria-hidden className="size-4 transition-transform group-hover:translate-x-0.5" />
             </Button>
           </div>
         </div>

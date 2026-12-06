@@ -126,7 +126,7 @@ export default function Hero() {
               Committed to <span className="text-brand-gold">Better Health</span> and Better Life.
             </>
           }
-          body="Quality medicines for everyday clinical needs: pain relief, gastro care, allergy, nutritional support and antibiotics."
+          body="Sixteen well-established medicines for the conditions doctors treat every day, each one manufactured by a WHO-GMP certified company."
         />
       ),
       visual: <PackStage priority items={pick("nuragesic-sp", "nuraraft", "nuracobal-od-inj")} />,
@@ -142,7 +142,7 @@ export default function Hero() {
               Relief your patients can <span className="text-brand-gold">count on</span>.
             </>
           }
-          body="Proven combinations for post-operative and musculoskeletal pain, acidity, reflux and infant colic, in forms for every age."
+          body="Proven combinations for post-operative and musculoskeletal pain, acidity, reflux, nausea and infant colic, in forms for every age."
         />
       ),
       visual: <PackStage items={pick("nurazole-dsr", "nurapeptin", "nuragesic-p")} />,
@@ -158,7 +158,7 @@ export default function Hero() {
               Manufactured by <span className="text-brand-gold">WHO-GMP certified</span> companies.
             </>
           }
-          body="Every NuraHealth product is made by WHO-GMP certified manufacturers, so each pack meets the same high standard."
+          body="We entrust production only to WHO-GMP certified companies, so every pack is made under the same documented controls."
         />
       ),
       visual: <QualityVisual />,

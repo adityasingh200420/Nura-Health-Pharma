@@ -45,3 +45,22 @@ export function ShieldArt({ badge }: { badge?: boolean }) {
     </div>
   );
 }
+
+/** Big "25 years" emblem for the About hero. */
+export function YearsBadge({ years }: { years: number }) {
+  return (
+    <div className="relative mx-auto grid size-72 place-items-center">
+      <div aria-hidden className="absolute inset-0 rounded-full border border-white/15" />
+      <div aria-hidden className="absolute inset-5 rounded-full border border-dashed border-brand-gold/40" />
+      <div aria-hidden className="absolute inset-12 rounded-full bg-white/10 blur-xl" />
+      <div className="relative text-center">
+        <p className="bg-gradient-to-b from-brand-gold to-brand-orange bg-clip-text font-display text-8xl leading-none font-extrabold text-transparent">
+          {years}
+        </p>
+        <p className="mt-2 font-display text-sm font-semibold tracking-[0.25em] text-white uppercase">Years of</p>
+        <p className="font-display text-sm font-semibold tracking-[0.25em] text-white/70 uppercase">experience</p>
+      </div>
+      <Image src={shield} alt="" sizes="64px" className="absolute right-6 bottom-8 w-14 drop-shadow-lg" />
+    </div>
+  );
+}

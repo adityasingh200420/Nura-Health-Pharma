@@ -20,7 +20,7 @@ export default function ProductHighlights() {
         <SectionHeading
           eyebrow="Product highlights"
           title="See our brands up close"
-          intro="Swipe through the visual aids our team shares with doctors: the key facts on each brand at a glance."
+          intro="The visual aids our team shares with doctors, with the key facts on each brand at a glance."
         />
       </Container>
       <div className="mt-4">

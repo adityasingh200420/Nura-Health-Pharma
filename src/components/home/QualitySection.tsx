@@ -16,8 +16,8 @@ export default function QualitySection() {
           <SectionHeading
             tone="light"
             eyebrow="Our promise"
-            title="Quality is not a department. It is how we work."
-            intro="From the manufacturers we partner with to the formulations we choose, every decision starts with the patient who will take the medicine."
+            title="Four commitments behind every pack"
+            intro="These are the standards we hold ourselves to, from the manufacturer we choose to the patient who takes the medicine."
           />
           <div data-reveal className="mt-8">
             <Button href="/quality" variant="light">

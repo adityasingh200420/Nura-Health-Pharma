@@ -45,7 +45,7 @@ export const therapyAreas: TherapyArea[] = [
     slug: "pain-inflammation",
     name: "Pain & Inflammation",
     summary:
-      "Analgesic and anti-inflammatory combinations for post-operative, dental, musculoskeletal and menstrual pain, and fever.",
+      "Aceclofenac, mefenamic acid and diclofenac formulations for post-operative, dental, musculoskeletal and menstrual pain, plus a paediatric suspension for fever.",
     color: "#C8161F",
     icon: "bone",
   },
@@ -53,7 +53,7 @@ export const therapyAreas: TherapyArea[] = [
     slug: "gastro-care",
     name: "Gastro Care",
     summary:
-      "Relief from acidity, reflux, nausea and indigestion, with options for adults, children and infants.",
+      "Pantoprazole with domperidone SR, ondansetron in tablet and injection forms, an alginate antacid and digestive drops for infants.",
     color: "#0F8F7E",
     icon: "soup",
   },
@@ -61,14 +61,14 @@ export const therapyAreas: TherapyArea[] = [
     slug: "allergy-steroid",
     name: "Allergy & Steroid",
     summary:
-      "Antihistamine and corticosteroid therapy for allergic rhinitis, asthma and inflammatory conditions.",
+      "Levocetirizine with montelukast for allergic rhinitis and asthma, and deflazacort for inflammatory conditions.",
     color: "#1C62C3",
     icon: "wind",
   },
   {
     slug: "nutritional-support",
     name: "Nutritional Support",
-    summary: "Methylcobalamin injections for vitamin B12 deficiency and diabetic or peripheral neuropathy.",
+    summary: "Methylcobalamin injections in 500 mcg and 1500 mcg strengths for vitamin B12 deficiency and neuropathy.",
     color: "#D9770B",
     icon: "droplets",
   },
@@ -76,7 +76,7 @@ export const therapyAreas: TherapyArea[] = [
     slug: "antibiotics",
     name: "Antibiotics",
     summary:
-      "Broad-spectrum antibiotics for respiratory, ENT, urinary, skin and dental infections.",
+      "Cefpodoxime, and amoxycillin with clavulanic acid, for respiratory, ENT, urinary, skin and dental infections.",
     color: "#5B45B8",
     icon: "bug",
   },

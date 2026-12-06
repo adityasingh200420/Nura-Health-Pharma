@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+/* Brand tokens, sampled from the NuraHealth product reminder card. */
+@theme {
+  --color-brand-red: #a7131b;
+  --color-brand-red-bright: #d0161f;
+  --color-brand-navy: #0d3a8b;
+  --color-brand-navy-deep: #082a66;
+  --color-brand-ink: #0b1b3a;
+  --color-brand-blue: #1c62c3;
+  --color-brand-orange: #f08a12;
+  --color-brand-gold: #f5c21a;
+  --color-brand-mist: #e9f0fa;
+  --color-brand-sky: #dae7f7;
+  --color-brand-line: #d5deeb;
+  --color-muted: #5b6577;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(13 58 139 / 0.06), 0 8px 24px -8px rgb(13 58 139 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(13 58 139 / 0.06), 0 22px 44px -16px rgb(13 58 139 / 0.28);
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-white font-sans text-brand-ink antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-balance;
+  }
+  ::selection {
+    @apply bg-brand-navy text-white;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-blue;
+  }
+}
+
+/* The red-orange-gold rule from the brand card. */
+@utility brand-stripe {
+  background: linear-gradient(
+    90deg,
+    var(--color-brand-red-bright) 0 33.33%,
+    var(--color-brand-orange) 33.33% 66.66%,
+    var(--color-brand-gold) 66.66% 100%
+  );
+}
+
+@utility eyebrow {
+  @apply font-display text-xs font-semibold tracking-[0.22em] text-brand-blue uppercase;
+}
+
+/* Scroll reveal: pure CSS scroll-driven animation; browsers without support just show the content. */
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@supports (animation-timeline: view()) {
+  [data-reveal] {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 55%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-reveal] {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

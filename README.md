@@ -60,12 +60,11 @@ Brand colours are defined as Tailwind tokens in `src/app/globals.css` (`brand-re
 
 1. Push this repo to GitHub.
 2. On vercel.com, choose **Add New → Project**, import the repo and deploy. No settings are needed.
-3. In Vercel, open **Project → Settings → Domains** and add `nurahealthpharma.com` and `www.nurahealthpharma.com`.
+3. In Vercel, open **Project → Settings → Domains** and add `nurahealthpharma.com` with "Redirect apex domains to www" ticked. `www.nurahealthpharma.com` is the primary address and matches `site.url`.
 4. In GoDaddy, open **My Products → Domain → DNS**, then add the records Vercel shows. Usually that is an `A` record for `@` and a `CNAME` for `www`. Delete any old GoDaddy "Parked" `A` record for `@`.
 5. Wait for DNS to propagate. Vercel issues the HTTPS certificate on its own.
 
 ## Before go-live
 
-- [ ] Check that the domain bought on GoDaddy is `nurahealthpharma.com`, matching `site.url` and the `info@` mailbox.
 - [ ] Review the mission and vision text in `src/content/site.ts`.
 - [ ] Decide whether the visual aid slides, which contain clinical claims, should be public or for HCPs only.

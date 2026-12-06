@@ -8,7 +8,7 @@ export const site = {
   tagline: "Committed to Better Health and Better Life.",
   description:
     "NuraHealth Pharmaceuticals markets quality medicines across pain management, gastro care, allergy, nutritional support and antibiotics, manufactured by WHO-GMP certified companies.",
-  url: "https://nurahealthpharma.com",
+  url: "https://www.nurahealthpharma.com",
   phone: "+91 8279765579",
   phoneHref: "tel:+918279765579",
   /** WhatsApp number (digits only) used by the enquiry form. */
